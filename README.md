@@ -337,13 +337,15 @@ src/pretrained_ner.py 完成三件事：
 1. 使用 src/data_loader.py 的 to_bio() 将两领域标注转为 BIO 标签；
 2. 按 config.json 的 model 配置（bert-base-chinese，max_seq_length=256，5 epochs，lr=5e-5）微调 BERT-CRF 序列标注模型；
 3. 用 bio_to_entities() 解码后接入现有评测与结构化抽取流程，对比本 README 中的四种方案。
+
 七、成员任务
 成员:赵雨 彭家喻
-任务
+任务：
 数据标注与词典构建
 识别方案设计（基线 / 上下文增强 / 融合）
 预训练模型接入与适配
 评测体系、结构化抽取与文档
+
 八、作业要求对照检查表
 作业要求
 落实情况
