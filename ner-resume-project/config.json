@@ -1,0 +1,44 @@
+{
+  "project": {
+    "name": "chinese-domain-ner",
+    "description": "任务7：中文命名实体识别应用设计（简历信息提取 + 医疗电子病历实体抽取）",
+    "version": "1.0.0"
+  },
+  "active_domain": "resume",
+  "domains": {
+    "resume": {
+      "label": "简历信息提取",
+      "data_path": "data/raw/resumes.json",
+      "lexicon_path": "data/raw/lexicon.json",
+      "entity_types": ["NAME", "PHONE", "EMAIL", "SCHOOL", "COMPANY", "TITLE", "EDU", "SKILL", "LOCATION", "TIME"],
+      "extractor": "ResumeExtractor"
+    },
+    "medical": {
+      "label": "医疗电子病历实体抽取",
+      "data_path": "data/raw/medical_records.json",
+      "lexicon_path": "data/raw/medical_lexicon.json",
+      "entity_types": ["NAME", "AGE", "TIME", "DEPARTMENT", "DISEASE", "SYMPTOM", "DRUG", "DOSAGE", "EXAM"],
+      "extractor": "MedicalRecordExtractor"
+    }
+  },
+  "paths": {
+    "results_dir": "experiments/results",
+    "output_dir": "outputs"
+  },
+  "model": {
+    "pretrained_model": "bert-base-chinese",
+    "max_seq_length": 256,
+    "batch_size": 8,
+    "epochs": 5,
+    "learning_rate": 5e-5,
+    "scheme": "BIO"
+  },
+  "pretrained": {
+    "model_dir": "models",
+    "resume": "iic/nlp_lstm_named-entity-recognition_chinese-resume",
+    "medical": "iic/nlp_raner_named-entity-recognition_chinese-base-cmeee"
+  },
+  "evaluation": {
+    "matching_mode": "strict"
+  }
+}

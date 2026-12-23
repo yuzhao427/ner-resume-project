@@ -1,0 +1,699 @@
+{
+  "matching_mode": "strict",
+  "num_samples": 8,
+  "total_gold": 124,
+  "total_pred": 41,
+  "total_tp": 30,
+  "micro_precision": 0.7317,
+  "micro_recall": 0.2419,
+  "micro_f1": 0.3636,
+  "macro_f1": 0.3243,
+  "per_type": {
+    "NAME": {
+      "tp": 1,
+      "pred": 1,
+      "gold": 8,
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222
+    },
+    "PHONE": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "EMAIL": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "SCHOOL": {
+      "tp": 9,
+      "pred": 9,
+      "gold": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "COMPANY": {
+      "tp": 5,
+      "pred": 12,
+      "gold": 10,
+      "precision": 0.4167,
+      "recall": 0.5,
+      "f1": 0.4545
+    },
+    "TITLE": {
+      "tp": 6,
+      "pred": 8,
+      "gold": 10,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6667
+    },
+    "EDU": {
+      "tp": 9,
+      "pred": 11,
+      "gold": 9,
+      "precision": 0.8182,
+      "recall": 1.0,
+      "f1": 0.9
+    },
+    "SKILL": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 35,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "LOCATION": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "TIME": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 19,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "details": [
+    {
+      "id": "R01",
+      "gold_count": 15,
+      "pred_count": 5,
+      "tp": 3,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          44,
+          "EMAIL"
+        ],
+        [
+          50,
+          52,
+          "LOCATION"
+        ],
+        [
+          58,
+          73,
+          "TIME"
+        ],
+        [
+          102,
+          117,
+          "TIME"
+        ],
+        [
+          121,
+          125,
+          "COMPANY"
+        ],
+        [
+          145,
+          151,
+          "SKILL"
+        ],
+        [
+          152,
+          159,
+          "SKILL"
+        ],
+        [
+          160,
+          164,
+          "SKILL"
+        ],
+        [
+          165,
+          168,
+          "SKILL"
+        ],
+        [
+          169,
+          174,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          152,
+          159,
+          "COMPANY"
+        ],
+        [
+          165,
+          173,
+          "COMPANY"
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "gold_count": 15,
+      "pred_count": 4,
+      "tp": 3,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          40,
+          "EMAIL"
+        ],
+        [
+          46,
+          48,
+          "LOCATION"
+        ],
+        [
+          54,
+          69,
+          "TIME"
+        ],
+        [
+          94,
+          103,
+          "TIME"
+        ],
+        [
+          114,
+          121,
+          "TITLE"
+        ],
+        [
+          126,
+          130,
+          "SKILL"
+        ],
+        [
+          131,
+          137,
+          "SKILL"
+        ],
+        [
+          138,
+          143,
+          "SKILL"
+        ],
+        [
+          144,
+          149,
+          "SKILL"
+        ],
+        [
+          150,
+          156,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          126,
+          130,
+          "EDU"
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "gold_count": 17,
+      "pred_count": 7,
+      "tp": 6,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          45,
+          "EMAIL"
+        ],
+        [
+          51,
+          53,
+          "LOCATION"
+        ],
+        [
+          59,
+          74,
+          "TIME"
+        ],
+        [
+          100,
+          115,
+          "TIME"
+        ],
+        [
+          132,
+          139,
+          "TIME"
+        ],
+        [
+          155,
+          161,
+          "SKILL"
+        ],
+        [
+          162,
+          165,
+          "SKILL"
+        ],
+        [
+          166,
+          171,
+          "SKILL"
+        ],
+        [
+          172,
+          176,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          172,
+          175,
+          "TITLE"
+        ]
+      ]
+    },
+    {
+      "id": "R04",
+      "gold_count": 14,
+      "pred_count": 4,
+      "tp": 2,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          44,
+          "EMAIL"
+        ],
+        [
+          50,
+          52,
+          "LOCATION"
+        ],
+        [
+          58,
+          73,
+          "TIME"
+        ],
+        [
+          100,
+          115,
+          "TIME"
+        ],
+        [
+          119,
+          123,
+          "COMPANY"
+        ],
+        [
+          126,
+          131,
+          "TITLE"
+        ],
+        [
+          136,
+          139,
+          "SKILL"
+        ],
+        [
+          140,
+          145,
+          "SKILL"
+        ],
+        [
+          146,
+          149,
+          "SKILL"
+        ],
+        [
+          150,
+          155,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          140,
+          145,
+          "COMPANY"
+        ],
+        [
+          146,
+          149,
+          "COMPANY"
+        ]
+      ]
+    },
+    {
+      "id": "R05",
+      "gold_count": 18,
+      "pred_count": 7,
+      "tp": 5,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          43,
+          "EMAIL"
+        ],
+        [
+          49,
+          51,
+          "LOCATION"
+        ],
+        [
+          57,
+          72,
+          "TIME"
+        ],
+        [
+          97,
+          112,
+          "TIME"
+        ],
+        [
+          116,
+          118,
+          "COMPANY"
+        ],
+        [
+          129,
+          136,
+          "TIME"
+        ],
+        [
+          155,
+          161,
+          "SKILL"
+        ],
+        [
+          162,
+          172,
+          "SKILL"
+        ],
+        [
+          173,
+          177,
+          "SKILL"
+        ],
+        [
+          178,
+          184,
+          "SKILL"
+        ],
+        [
+          185,
+          189,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          178,
+          184,
+          "TITLE"
+        ],
+        [
+          185,
+          188,
+          "COMPANY"
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "gold_count": 17,
+      "pred_count": 5,
+      "tp": 4,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          43,
+          "EMAIL"
+        ],
+        [
+          49,
+          51,
+          "LOCATION"
+        ],
+        [
+          57,
+          72,
+          "TIME"
+        ],
+        [
+          94,
+          109,
+          "TIME"
+        ],
+        [
+          135,
+          144,
+          "TIME"
+        ],
+        [
+          148,
+          150,
+          "COMPANY"
+        ],
+        [
+          153,
+          158,
+          "TITLE"
+        ],
+        [
+          163,
+          169,
+          "SKILL"
+        ],
+        [
+          170,
+          173,
+          "SKILL"
+        ],
+        [
+          174,
+          185,
+          "SKILL"
+        ],
+        [
+          186,
+          190,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          153,
+          158,
+          "EDU"
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "gold_count": 14,
+      "pred_count": 5,
+      "tp": 3,
+      "missed": [
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          42,
+          "EMAIL"
+        ],
+        [
+          48,
+          50,
+          "LOCATION"
+        ],
+        [
+          56,
+          71,
+          "TIME"
+        ],
+        [
+          96,
+          112,
+          "TIME"
+        ],
+        [
+          116,
+          118,
+          "COMPANY"
+        ],
+        [
+          121,
+          128,
+          "TITLE"
+        ],
+        [
+          133,
+          143,
+          "SKILL"
+        ],
+        [
+          144,
+          147,
+          "SKILL"
+        ],
+        [
+          148,
+          151,
+          "SKILL"
+        ],
+        [
+          152,
+          157,
+          "SKILL"
+        ]
+      ],
+      "false_positive": [
+        [
+          133,
+          143,
+          "COMPANY"
+        ],
+        [
+          144,
+          156,
+          "COMPANY"
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "gold_count": 14,
+      "pred_count": 4,
+      "tp": 4,
+      "missed": [
+        [
+          3,
+          5,
+          "NAME"
+        ],
+        [
+          9,
+          20,
+          "PHONE"
+        ],
+        [
+          24,
+          44,
+          "EMAIL"
+        ],
+        [
+          50,
+          52,
+          "LOCATION"
+        ],
+        [
+          58,
+          73,
+          "TIME"
+        ],
+        [
+          101,
+          116,
+          "TIME"
+        ],
+        [
+          134,
+          140,
+          "SKILL"
+        ],
+        [
+          141,
+          144,
+          "SKILL"
+        ],
+        [
+          145,
+          150,
+          "SKILL"
+        ],
+        [
+          151,
+          157,
+          "SKILL"
+        ]
+      ],
+      "false_positive": []
+    }
+  ]
+}

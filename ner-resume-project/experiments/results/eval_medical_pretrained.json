@@ -1,0 +1,345 @@
+{
+  "matching_mode": "strict",
+  "num_samples": 5,
+  "total_gold": 75,
+  "total_pred": 43,
+  "total_tp": 38,
+  "micro_precision": 0.8837,
+  "micro_recall": 0.5067,
+  "micro_f1": 0.6441,
+  "macro_f1": 0.4401,
+  "per_type": {
+    "NAME": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "AGE": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "TIME": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "DEPARTMENT": {
+      "tp": 5,
+      "pred": 5,
+      "gold": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DISEASE": {
+      "tp": 4,
+      "pred": 5,
+      "gold": 7,
+      "precision": 0.8,
+      "recall": 0.5714,
+      "f1": 0.6667
+    },
+    "SYMPTOM": {
+      "tp": 16,
+      "pred": 18,
+      "gold": 16,
+      "precision": 0.8889,
+      "recall": 1.0,
+      "f1": 0.9412
+    },
+    "DRUG": {
+      "tp": 10,
+      "pred": 10,
+      "gold": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DOSAGE": {
+      "tp": 0,
+      "pred": 0,
+      "gold": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "EXAM": {
+      "tp": 3,
+      "pred": 5,
+      "gold": 12,
+      "precision": 0.6,
+      "recall": 0.25,
+      "f1": 0.3529
+    }
+  },
+  "details": [
+    {
+      "id": "M01",
+      "gold_count": 15,
+      "pred_count": 9,
+      "tp": 9,
+      "missed": [
+        [
+          5,
+          7,
+          "NAME"
+        ],
+        [
+          13,
+          23,
+          "TIME"
+        ],
+        [
+          35,
+          38,
+          "AGE"
+        ],
+        [
+          75,
+          79,
+          "EXAM"
+        ],
+        [
+          91,
+          95,
+          "DOSAGE"
+        ],
+        [
+          109,
+          113,
+          "DOSAGE"
+        ]
+      ],
+      "false_positive": []
+    },
+    {
+      "id": "M02",
+      "gold_count": 16,
+      "pred_count": 9,
+      "tp": 7,
+      "missed": [
+        [
+          5,
+          7,
+          "NAME"
+        ],
+        [
+          13,
+          22,
+          "TIME"
+        ],
+        [
+          35,
+          38,
+          "AGE"
+        ],
+        [
+          57,
+          62,
+          "DISEASE"
+        ],
+        [
+          80,
+          83,
+          "EXAM"
+        ],
+        [
+          84,
+          90,
+          "EXAM"
+        ],
+        [
+          91,
+          95,
+          "EXAM"
+        ],
+        [
+          106,
+          109,
+          "DOSAGE"
+        ],
+        [
+          123,
+          127,
+          "DOSAGE"
+        ]
+      ],
+      "false_positive": [
+        [
+          57,
+          60,
+          "DISEASE"
+        ],
+        [
+          91,
+          93,
+          "EXAM"
+        ]
+      ]
+    },
+    {
+      "id": "M03",
+      "gold_count": 14,
+      "pred_count": 7,
+      "tp": 7,
+      "missed": [
+        [
+          5,
+          7,
+          "NAME"
+        ],
+        [
+          13,
+          23,
+          "TIME"
+        ],
+        [
+          35,
+          38,
+          "AGE"
+        ],
+        [
+          67,
+          76,
+          "EXAM"
+        ],
+        [
+          77,
+          79,
+          "EXAM"
+        ],
+        [
+          93,
+          97,
+          "DOSAGE"
+        ],
+        [
+          109,
+          113,
+          "DOSAGE"
+        ]
+      ],
+      "false_positive": []
+    },
+    {
+      "id": "M04",
+      "gold_count": 15,
+      "pred_count": 10,
+      "tp": 9,
+      "missed": [
+        [
+          5,
+          7,
+          "NAME"
+        ],
+        [
+          13,
+          22,
+          "TIME"
+        ],
+        [
+          34,
+          37,
+          "AGE"
+        ],
+        [
+          67,
+          71,
+          "EXAM"
+        ],
+        [
+          95,
+          99,
+          "DOSAGE"
+        ],
+        [
+          111,
+          115,
+          "DOSAGE"
+        ]
+      ],
+      "false_positive": [
+        [
+          69,
+          71,
+          "EXAM"
+        ]
+      ]
+    },
+    {
+      "id": "M05",
+      "gold_count": 15,
+      "pred_count": 8,
+      "tp": 6,
+      "missed": [
+        [
+          5,
+          7,
+          "NAME"
+        ],
+        [
+          13,
+          23,
+          "TIME"
+        ],
+        [
+          35,
+          38,
+          "AGE"
+        ],
+        [
+          57,
+          62,
+          "DISEASE"
+        ],
+        [
+          63,
+          67,
+          "DISEASE"
+        ],
+        [
+          72,
+          76,
+          "EXAM"
+        ],
+        [
+          77,
+          82,
+          "EXAM"
+        ],
+        [
+          93,
+          97,
+          "DOSAGE"
+        ],
+        [
+          111,
+          115,
+          "DOSAGE"
+        ]
+      ],
+      "false_positive": [
+        [
+          57,
+          62,
+          "SYMPTOM"
+        ],
+        [
+          63,
+          67,
+          "SYMPTOM"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# 轻量版依赖：仅 Python 3.9+ 标准库即可运行规则方案（baseline / enhanced）
+# 本文件无需安装任何第三方包，保留用于说明零依赖可复现性：
+#   pip install -r requirements-lite.txt
+#   python main.py --demo
+#   python experiments/run_experiment.py   # 自动检测：无模型依赖时仅运行规则方案

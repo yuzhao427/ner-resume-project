@@ -1,0 +1,482 @@
+[
+  {
+    "id": "M01",
+    "text": "患者姓名：王芳｜就诊时间：2024年3月15日｜科室：呼吸内科｜年龄：34岁\n主诉：咳嗽、发热、咽痛、胸闷三天。\n诊断：急性支气管炎。\n检查：血常规、胸部X线。\n处方：阿莫西林胶囊 0.5g 每日三次；布洛芬缓释胶囊 0.3g 必要时服用。",
+    "entities": [
+      {
+        "text": "王芳",
+        "type": "NAME",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "text": "2024年3月15日",
+        "type": "TIME",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "text": "呼吸内科",
+        "type": "DEPARTMENT",
+        "start": 27,
+        "end": 31
+      },
+      {
+        "text": "34岁",
+        "type": "AGE",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "text": "咳嗽",
+        "type": "SYMPTOM",
+        "start": 42,
+        "end": 44
+      },
+      {
+        "text": "发热",
+        "type": "SYMPTOM",
+        "start": 45,
+        "end": 47
+      },
+      {
+        "text": "咽痛",
+        "type": "SYMPTOM",
+        "start": 48,
+        "end": 50
+      },
+      {
+        "text": "胸闷",
+        "type": "SYMPTOM",
+        "start": 51,
+        "end": 53
+      },
+      {
+        "text": "急性支气管炎",
+        "type": "DISEASE",
+        "start": 60,
+        "end": 66
+      },
+      {
+        "text": "血常规",
+        "type": "EXAM",
+        "start": 71,
+        "end": 74
+      },
+      {
+        "text": "胸部X线",
+        "type": "EXAM",
+        "start": 75,
+        "end": 79
+      },
+      {
+        "text": "阿莫西林胶囊",
+        "type": "DRUG",
+        "start": 84,
+        "end": 90
+      },
+      {
+        "text": "0.5g",
+        "type": "DOSAGE",
+        "start": 91,
+        "end": 95
+      },
+      {
+        "text": "布洛芬缓释胶囊",
+        "type": "DRUG",
+        "start": 101,
+        "end": 108
+      },
+      {
+        "text": "0.3g",
+        "type": "DOSAGE",
+        "start": 109,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "text": "患者姓名：李强｜就诊时间：2024年5月2日｜科室：心血管内科｜年龄：58岁\n主诉：心悸、头晕、气短一周。\n诊断：高血压2级，冠状动脉粥样硬化性心脏病。\n检查：心电图、动态血压监测、血脂四项。\n处方：氨氯地平片 5mg 每日一次；阿托伐他汀钙片 20mg 每晚一次。",
+    "entities": [
+      {
+        "text": "李强",
+        "type": "NAME",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "text": "2024年5月2日",
+        "type": "TIME",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "text": "心血管内科",
+        "type": "DEPARTMENT",
+        "start": 26,
+        "end": 31
+      },
+      {
+        "text": "58岁",
+        "type": "AGE",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "text": "心悸",
+        "type": "SYMPTOM",
+        "start": 42,
+        "end": 44
+      },
+      {
+        "text": "头晕",
+        "type": "SYMPTOM",
+        "start": 45,
+        "end": 47
+      },
+      {
+        "text": "气短",
+        "type": "SYMPTOM",
+        "start": 48,
+        "end": 50
+      },
+      {
+        "text": "高血压2级",
+        "type": "DISEASE",
+        "start": 57,
+        "end": 62
+      },
+      {
+        "text": "冠状动脉粥样硬化性心脏病",
+        "type": "DISEASE",
+        "start": 63,
+        "end": 75
+      },
+      {
+        "text": "心电图",
+        "type": "EXAM",
+        "start": 80,
+        "end": 83
+      },
+      {
+        "text": "动态血压监测",
+        "type": "EXAM",
+        "start": 84,
+        "end": 90
+      },
+      {
+        "text": "血脂四项",
+        "type": "EXAM",
+        "start": 91,
+        "end": 95
+      },
+      {
+        "text": "氨氯地平片",
+        "type": "DRUG",
+        "start": 100,
+        "end": 105
+      },
+      {
+        "text": "5mg",
+        "type": "DOSAGE",
+        "start": 106,
+        "end": 109
+      },
+      {
+        "text": "阿托伐他汀钙片",
+        "type": "DRUG",
+        "start": 115,
+        "end": 122
+      },
+      {
+        "text": "20mg",
+        "type": "DOSAGE",
+        "start": 123,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "text": "患者姓名：陈静｜就诊时间：2024年6月18日｜科室：消化内科｜年龄：29岁\n主诉：上腹痛、反酸、恶心两天。\n诊断：慢性胃炎。\n检查：幽门螺杆菌呼气试验、胃镜。\n处方：奥美拉唑肠溶胶囊 20mg 每日两次；铝碳酸镁片 0.5g 餐后嚼服。",
+    "entities": [
+      {
+        "text": "陈静",
+        "type": "NAME",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "text": "2024年6月18日",
+        "type": "TIME",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "text": "消化内科",
+        "type": "DEPARTMENT",
+        "start": 27,
+        "end": 31
+      },
+      {
+        "text": "29岁",
+        "type": "AGE",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "text": "上腹痛",
+        "type": "SYMPTOM",
+        "start": 42,
+        "end": 45
+      },
+      {
+        "text": "反酸",
+        "type": "SYMPTOM",
+        "start": 46,
+        "end": 48
+      },
+      {
+        "text": "恶心",
+        "type": "SYMPTOM",
+        "start": 49,
+        "end": 51
+      },
+      {
+        "text": "慢性胃炎",
+        "type": "DISEASE",
+        "start": 58,
+        "end": 62
+      },
+      {
+        "text": "幽门螺杆菌呼气试验",
+        "type": "EXAM",
+        "start": 67,
+        "end": 76
+      },
+      {
+        "text": "胃镜",
+        "type": "EXAM",
+        "start": 77,
+        "end": 79
+      },
+      {
+        "text": "奥美拉唑肠溶胶囊",
+        "type": "DRUG",
+        "start": 84,
+        "end": 92
+      },
+      {
+        "text": "20mg",
+        "type": "DOSAGE",
+        "start": 93,
+        "end": 97
+      },
+      {
+        "text": "铝碳酸镁片",
+        "type": "DRUG",
+        "start": 103,
+        "end": 108
+      },
+      {
+        "text": "0.5g",
+        "type": "DOSAGE",
+        "start": 109,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "text": "患者姓名：赵敏｜就诊时间：2024年8月7日｜科室：内分泌科｜年龄：45岁\n主诉：多饮、多尿、乏力一个月。\n诊断：2型糖尿病。\n检查：空腹血糖、糖化血红蛋白、尿常规。\n处方：二甲双胍缓释片 0.5g 每日两次；阿卡波糖片 50mg 随餐服用。",
+    "entities": [
+      {
+        "text": "赵敏",
+        "type": "NAME",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "text": "2024年8月7日",
+        "type": "TIME",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "text": "内分泌科",
+        "type": "DEPARTMENT",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "text": "45岁",
+        "type": "AGE",
+        "start": 34,
+        "end": 37
+      },
+      {
+        "text": "多饮",
+        "type": "SYMPTOM",
+        "start": 41,
+        "end": 43
+      },
+      {
+        "text": "多尿",
+        "type": "SYMPTOM",
+        "start": 44,
+        "end": 46
+      },
+      {
+        "text": "乏力",
+        "type": "SYMPTOM",
+        "start": 47,
+        "end": 49
+      },
+      {
+        "text": "2型糖尿病",
+        "type": "DISEASE",
+        "start": 57,
+        "end": 62
+      },
+      {
+        "text": "空腹血糖",
+        "type": "EXAM",
+        "start": 67,
+        "end": 71
+      },
+      {
+        "text": "糖化血红蛋白",
+        "type": "EXAM",
+        "start": 72,
+        "end": 78
+      },
+      {
+        "text": "尿常规",
+        "type": "EXAM",
+        "start": 79,
+        "end": 82
+      },
+      {
+        "text": "二甲双胍缓释片",
+        "type": "DRUG",
+        "start": 87,
+        "end": 94
+      },
+      {
+        "text": "0.5g",
+        "type": "DOSAGE",
+        "start": 95,
+        "end": 99
+      },
+      {
+        "text": "阿卡波糖片",
+        "type": "DRUG",
+        "start": 105,
+        "end": 110
+      },
+      {
+        "text": "50mg",
+        "type": "DOSAGE",
+        "start": 111,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "text": "患者姓名：孙浩｜就诊时间：2024年9月23日｜科室：神经内科｜年龄：62岁\n主诉：头痛、眩晕、失眠两周。\n诊断：脑供血不足，睡眠障碍。\n检查：头颅CT、颈动脉超声。\n处方：尼莫地平片 20mg 每日三次；银杏叶提取物片 40mg 每日三次。",
+    "entities": [
+      {
+        "text": "孙浩",
+        "type": "NAME",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "text": "2024年9月23日",
+        "type": "TIME",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "text": "神经内科",
+        "type": "DEPARTMENT",
+        "start": 27,
+        "end": 31
+      },
+      {
+        "text": "62岁",
+        "type": "AGE",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "text": "头痛",
+        "type": "SYMPTOM",
+        "start": 42,
+        "end": 44
+      },
+      {
+        "text": "眩晕",
+        "type": "SYMPTOM",
+        "start": 45,
+        "end": 47
+      },
+      {
+        "text": "失眠",
+        "type": "SYMPTOM",
+        "start": 48,
+        "end": 50
+      },
+      {
+        "text": "脑供血不足",
+        "type": "DISEASE",
+        "start": 57,
+        "end": 62
+      },
+      {
+        "text": "睡眠障碍",
+        "type": "DISEASE",
+        "start": 63,
+        "end": 67
+      },
+      {
+        "text": "头颅CT",
+        "type": "EXAM",
+        "start": 72,
+        "end": 76
+      },
+      {
+        "text": "颈动脉超声",
+        "type": "EXAM",
+        "start": 77,
+        "end": 82
+      },
+      {
+        "text": "尼莫地平片",
+        "type": "DRUG",
+        "start": 87,
+        "end": 92
+      },
+      {
+        "text": "20mg",
+        "type": "DOSAGE",
+        "start": 93,
+        "end": 97
+      },
+      {
+        "text": "银杏叶提取物片",
+        "type": "DRUG",
+        "start": 103,
+        "end": 110
+      },
+      {
+        "text": "40mg",
+        "type": "DOSAGE",
+        "start": 111,
+        "end": 115
+      }
+    ]
+  }
+]

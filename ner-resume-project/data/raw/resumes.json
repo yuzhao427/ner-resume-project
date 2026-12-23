@@ -1,0 +1,794 @@
+[
+  {
+    "id": "R01",
+    "text": "姓名：张伟｜电话：13812345678｜邮箱：zhangwei@example.com｜意向城市：北京\n教育经历：2018年9月至2022年6月，就读于浙江大学，计算机科学与技术专业，本科。\n工作经历：2022年7月至2024年3月，任职于字节跳动，担任算法工程师，负责推荐系统。\n技能：Python、PyTorch、机器学习、SQL、Linux",
+    "entities": [
+      {
+        "text": "张伟",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "13812345678",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "zhangwei@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 44
+      },
+      {
+        "text": "北京",
+        "type": "LOCATION",
+        "start": 50,
+        "end": 52
+      },
+      {
+        "text": "2018年9月至2022年6月",
+        "type": "TIME",
+        "start": 58,
+        "end": 73
+      },
+      {
+        "text": "浙江大学",
+        "type": "SCHOOL",
+        "start": 77,
+        "end": 81
+      },
+      {
+        "text": "本科",
+        "type": "EDU",
+        "start": 93,
+        "end": 95
+      },
+      {
+        "text": "2022年7月至2024年3月",
+        "type": "TIME",
+        "start": 102,
+        "end": 117
+      },
+      {
+        "text": "字节跳动",
+        "type": "COMPANY",
+        "start": 121,
+        "end": 125
+      },
+      {
+        "text": "算法工程师",
+        "type": "TITLE",
+        "start": 128,
+        "end": 133
+      },
+      {
+        "text": "Python",
+        "type": "SKILL",
+        "start": 145,
+        "end": 151
+      },
+      {
+        "text": "PyTorch",
+        "type": "SKILL",
+        "start": 152,
+        "end": 159
+      },
+      {
+        "text": "机器学习",
+        "type": "SKILL",
+        "start": 160,
+        "end": 164
+      },
+      {
+        "text": "SQL",
+        "type": "SKILL",
+        "start": 165,
+        "end": 168
+      },
+      {
+        "text": "Linux",
+        "type": "SKILL",
+        "start": 169,
+        "end": 174
+      }
+    ]
+  },
+  {
+    "id": "R02",
+    "text": "姓名：李娜｜电话：13987654321｜邮箱：lina@example.com｜意向城市：上海\n教育经历：2019年9月至2022年6月，就读于复旦大学，软件工程专业，硕士。\n工作经历：2022年7月至今，就职于腾讯科技，担任后端开发工程师。\n技能：Java、Spring、MySQL、Redis、Docker",
+    "entities": [
+      {
+        "text": "李娜",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "13987654321",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "lina@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 40
+      },
+      {
+        "text": "上海",
+        "type": "LOCATION",
+        "start": 46,
+        "end": 48
+      },
+      {
+        "text": "2019年9月至2022年6月",
+        "type": "TIME",
+        "start": 54,
+        "end": 69
+      },
+      {
+        "text": "复旦大学",
+        "type": "SCHOOL",
+        "start": 73,
+        "end": 77
+      },
+      {
+        "text": "硕士",
+        "type": "EDU",
+        "start": 85,
+        "end": 87
+      },
+      {
+        "text": "2022年7月至今",
+        "type": "TIME",
+        "start": 94,
+        "end": 103
+      },
+      {
+        "text": "腾讯科技",
+        "type": "COMPANY",
+        "start": 107,
+        "end": 111
+      },
+      {
+        "text": "后端开发工程师",
+        "type": "TITLE",
+        "start": 114,
+        "end": 121
+      },
+      {
+        "text": "Java",
+        "type": "SKILL",
+        "start": 126,
+        "end": 130
+      },
+      {
+        "text": "Spring",
+        "type": "SKILL",
+        "start": 131,
+        "end": 137
+      },
+      {
+        "text": "MySQL",
+        "type": "SKILL",
+        "start": 138,
+        "end": 143
+      },
+      {
+        "text": "Redis",
+        "type": "SKILL",
+        "start": 144,
+        "end": 149
+      },
+      {
+        "text": "Docker",
+        "type": "SKILL",
+        "start": 150,
+        "end": 156
+      }
+    ]
+  },
+  {
+    "id": "R03",
+    "text": "姓名：王强｜电话：13611112222｜邮箱：wangqiang@example.com｜意向城市：杭州\n教育经历：2015年9月至2019年6月，就读于华中科技大学，自动化专业，本科。\n工作经历：2019年7月至2023年5月，任职于阿里巴巴，担任数据分析师；2023年6月加入美团，担任产品经理。\n技能：Python、SQL、Spark、数据统计",
+    "entities": [
+      {
+        "text": "王强",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "13611112222",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "wangqiang@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 45
+      },
+      {
+        "text": "杭州",
+        "type": "LOCATION",
+        "start": 51,
+        "end": 53
+      },
+      {
+        "text": "2015年9月至2019年6月",
+        "type": "TIME",
+        "start": 59,
+        "end": 74
+      },
+      {
+        "text": "华中科技大学",
+        "type": "SCHOOL",
+        "start": 78,
+        "end": 84
+      },
+      {
+        "text": "本科",
+        "type": "EDU",
+        "start": 91,
+        "end": 93
+      },
+      {
+        "text": "2019年7月至2023年5月",
+        "type": "TIME",
+        "start": 100,
+        "end": 115
+      },
+      {
+        "text": "阿里巴巴",
+        "type": "COMPANY",
+        "start": 119,
+        "end": 123
+      },
+      {
+        "text": "数据分析师",
+        "type": "TITLE",
+        "start": 126,
+        "end": 131
+      },
+      {
+        "text": "2023年6月",
+        "type": "TIME",
+        "start": 132,
+        "end": 139
+      },
+      {
+        "text": "美团",
+        "type": "COMPANY",
+        "start": 141,
+        "end": 143
+      },
+      {
+        "text": "产品经理",
+        "type": "TITLE",
+        "start": 146,
+        "end": 150
+      },
+      {
+        "text": "Python",
+        "type": "SKILL",
+        "start": 155,
+        "end": 161
+      },
+      {
+        "text": "SQL",
+        "type": "SKILL",
+        "start": 162,
+        "end": 165
+      },
+      {
+        "text": "Spark",
+        "type": "SKILL",
+        "start": 166,
+        "end": 171
+      },
+      {
+        "text": "数据统计",
+        "type": "SKILL",
+        "start": 172,
+        "end": 176
+      }
+    ]
+  },
+  {
+    "id": "R04",
+    "text": "姓名：陈静｜电话：13722223333｜邮箱：chenjing@example.com｜意向城市：深圳\n教育经历：2016年9月至2020年6月，就读于中山大学，电子信息工程专业，本科。\n工作经历：2020年7月至2024年1月，任职于华为技术，担任软件工程师。\n技能：C++、Linux、Git、嵌入式开发",
+    "entities": [
+      {
+        "text": "陈静",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "13722223333",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "chenjing@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 44
+      },
+      {
+        "text": "深圳",
+        "type": "LOCATION",
+        "start": 50,
+        "end": 52
+      },
+      {
+        "text": "2016年9月至2020年6月",
+        "type": "TIME",
+        "start": 58,
+        "end": 73
+      },
+      {
+        "text": "中山大学",
+        "type": "SCHOOL",
+        "start": 77,
+        "end": 81
+      },
+      {
+        "text": "本科",
+        "type": "EDU",
+        "start": 91,
+        "end": 93
+      },
+      {
+        "text": "2020年7月至2024年1月",
+        "type": "TIME",
+        "start": 100,
+        "end": 115
+      },
+      {
+        "text": "华为技术",
+        "type": "COMPANY",
+        "start": 119,
+        "end": 123
+      },
+      {
+        "text": "软件工程师",
+        "type": "TITLE",
+        "start": 126,
+        "end": 131
+      },
+      {
+        "text": "C++",
+        "type": "SKILL",
+        "start": 136,
+        "end": 139
+      },
+      {
+        "text": "Linux",
+        "type": "SKILL",
+        "start": 140,
+        "end": 145
+      },
+      {
+        "text": "Git",
+        "type": "SKILL",
+        "start": 146,
+        "end": 149
+      },
+      {
+        "text": "嵌入式开发",
+        "type": "SKILL",
+        "start": 150,
+        "end": 155
+      }
+    ]
+  },
+  {
+    "id": "R05",
+    "text": "姓名：刘洋｜电话：13533334444｜邮箱：liuyang@example.com｜意向城市：南京\n教育经历：2017年9月至2020年6月，就读于南京大学，人工智能专业，硕士。\n工作经历：2020年7月至2022年8月，任职于百度，担任机器学习工程师；2022年9月加入小米科技，担任算法工程师。\n技能：Python、TensorFlow、BERT、自然语言处理、深度学习",
+    "entities": [
+      {
+        "text": "刘洋",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "13533334444",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "liuyang@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 43
+      },
+      {
+        "text": "南京",
+        "type": "LOCATION",
+        "start": 49,
+        "end": 51
+      },
+      {
+        "text": "2017年9月至2020年6月",
+        "type": "TIME",
+        "start": 57,
+        "end": 72
+      },
+      {
+        "text": "南京大学",
+        "type": "SCHOOL",
+        "start": 76,
+        "end": 80
+      },
+      {
+        "text": "硕士",
+        "type": "EDU",
+        "start": 88,
+        "end": 90
+      },
+      {
+        "text": "2020年7月至2022年8月",
+        "type": "TIME",
+        "start": 97,
+        "end": 112
+      },
+      {
+        "text": "百度",
+        "type": "COMPANY",
+        "start": 116,
+        "end": 118
+      },
+      {
+        "text": "机器学习工程师",
+        "type": "TITLE",
+        "start": 121,
+        "end": 128
+      },
+      {
+        "text": "2022年9月",
+        "type": "TIME",
+        "start": 129,
+        "end": 136
+      },
+      {
+        "text": "小米科技",
+        "type": "COMPANY",
+        "start": 138,
+        "end": 142
+      },
+      {
+        "text": "算法工程师",
+        "type": "TITLE",
+        "start": 145,
+        "end": 150
+      },
+      {
+        "text": "Python",
+        "type": "SKILL",
+        "start": 155,
+        "end": 161
+      },
+      {
+        "text": "TensorFlow",
+        "type": "SKILL",
+        "start": 162,
+        "end": 172
+      },
+      {
+        "text": "BERT",
+        "type": "SKILL",
+        "start": 173,
+        "end": 177
+      },
+      {
+        "text": "自然语言处理",
+        "type": "SKILL",
+        "start": 178,
+        "end": 184
+      },
+      {
+        "text": "深度学习",
+        "type": "SKILL",
+        "start": 185,
+        "end": 189
+      }
+    ]
+  },
+  {
+    "id": "R06",
+    "text": "姓名：赵敏｜电话：18844445555｜邮箱：zhaomin@example.com｜意向城市：广州\n教育经历：2014年9月至2018年6月，就读于武汉大学，数学与应用数学专业，本科；2018年9月至2021年6月，就读于上海交通大学，统计学专业，博士。\n工作经历：2021年7月至今，任职于网易，担任研究实习生。\n技能：Python、SQL、Transformer、机器学习",
+    "entities": [
+      {
+        "text": "赵敏",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "18844445555",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "zhaomin@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 43
+      },
+      {
+        "text": "广州",
+        "type": "LOCATION",
+        "start": 49,
+        "end": 51
+      },
+      {
+        "text": "2014年9月至2018年6月",
+        "type": "TIME",
+        "start": 57,
+        "end": 72
+      },
+      {
+        "text": "武汉大学",
+        "type": "SCHOOL",
+        "start": 76,
+        "end": 80
+      },
+      {
+        "text": "本科",
+        "type": "EDU",
+        "start": 91,
+        "end": 93
+      },
+      {
+        "text": "2018年9月至2021年6月",
+        "type": "TIME",
+        "start": 94,
+        "end": 109
+      },
+      {
+        "text": "上海交通大学",
+        "type": "SCHOOL",
+        "start": 113,
+        "end": 119
+      },
+      {
+        "text": "博士",
+        "type": "EDU",
+        "start": 126,
+        "end": 128
+      },
+      {
+        "text": "2021年7月至今",
+        "type": "TIME",
+        "start": 135,
+        "end": 144
+      },
+      {
+        "text": "网易",
+        "type": "COMPANY",
+        "start": 148,
+        "end": 150
+      },
+      {
+        "text": "研究实习生",
+        "type": "TITLE",
+        "start": 153,
+        "end": 158
+      },
+      {
+        "text": "Python",
+        "type": "SKILL",
+        "start": 163,
+        "end": 169
+      },
+      {
+        "text": "SQL",
+        "type": "SKILL",
+        "start": 170,
+        "end": 173
+      },
+      {
+        "text": "Transformer",
+        "type": "SKILL",
+        "start": 174,
+        "end": 185
+      },
+      {
+        "text": "机器学习",
+        "type": "SKILL",
+        "start": 186,
+        "end": 190
+      }
+    ]
+  },
+  {
+    "id": "R07",
+    "text": "姓名：孙浩｜电话：18655556666｜邮箱：sunhao@example.com｜意向城市：成都\n教育经历：2017年9月至2021年6月，就读于同济大学，土木工程专业，本科。\n工作经历：2021年7月至2023年12月，任职于携程，担任前端开发工程师。\n技能：JavaScript、Vue、Git、Linux",
+    "entities": [
+      {
+        "text": "孙浩",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "18655556666",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "sunhao@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 42
+      },
+      {
+        "text": "成都",
+        "type": "LOCATION",
+        "start": 48,
+        "end": 50
+      },
+      {
+        "text": "2017年9月至2021年6月",
+        "type": "TIME",
+        "start": 56,
+        "end": 71
+      },
+      {
+        "text": "同济大学",
+        "type": "SCHOOL",
+        "start": 75,
+        "end": 79
+      },
+      {
+        "text": "本科",
+        "type": "EDU",
+        "start": 87,
+        "end": 89
+      },
+      {
+        "text": "2021年7月至2023年12月",
+        "type": "TIME",
+        "start": 96,
+        "end": 112
+      },
+      {
+        "text": "携程",
+        "type": "COMPANY",
+        "start": 116,
+        "end": 118
+      },
+      {
+        "text": "前端开发工程师",
+        "type": "TITLE",
+        "start": 121,
+        "end": 128
+      },
+      {
+        "text": "JavaScript",
+        "type": "SKILL",
+        "start": 133,
+        "end": 143
+      },
+      {
+        "text": "Vue",
+        "type": "SKILL",
+        "start": 144,
+        "end": 147
+      },
+      {
+        "text": "Git",
+        "type": "SKILL",
+        "start": 148,
+        "end": 151
+      },
+      {
+        "text": "Linux",
+        "type": "SKILL",
+        "start": 152,
+        "end": 157
+      }
+    ]
+  },
+  {
+    "id": "R08",
+    "text": "姓名：周婷｜电话：15866667777｜邮箱：zhouting@example.com｜意向城市：苏州\n教育经历：2018年9月至2021年6月，就读于北京大学，信息与通信工程专业，硕士。\n工作经历：2021年7月至2024年5月，任职于京东，担任项目经理。\n技能：Python、SQL、Flink、Docker",
+    "entities": [
+      {
+        "text": "周婷",
+        "type": "NAME",
+        "start": 3,
+        "end": 5
+      },
+      {
+        "text": "15866667777",
+        "type": "PHONE",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "text": "zhouting@example.com",
+        "type": "EMAIL",
+        "start": 24,
+        "end": 44
+      },
+      {
+        "text": "苏州",
+        "type": "LOCATION",
+        "start": 50,
+        "end": 52
+      },
+      {
+        "text": "2018年9月至2021年6月",
+        "type": "TIME",
+        "start": 58,
+        "end": 73
+      },
+      {
+        "text": "北京大学",
+        "type": "SCHOOL",
+        "start": 77,
+        "end": 81
+      },
+      {
+        "text": "硕士",
+        "type": "EDU",
+        "start": 92,
+        "end": 94
+      },
+      {
+        "text": "2021年7月至2024年5月",
+        "type": "TIME",
+        "start": 101,
+        "end": 116
+      },
+      {
+        "text": "京东",
+        "type": "COMPANY",
+        "start": 120,
+        "end": 122
+      },
+      {
+        "text": "项目经理",
+        "type": "TITLE",
+        "start": 125,
+        "end": 129
+      },
+      {
+        "text": "Python",
+        "type": "SKILL",
+        "start": 134,
+        "end": 140
+      },
+      {
+        "text": "SQL",
+        "type": "SKILL",
+        "start": 141,
+        "end": 144
+      },
+      {
+        "text": "Flink",
+        "type": "SKILL",
+        "start": 145,
+        "end": 150
+      },
+      {
+        "text": "Docker",
+        "type": "SKILL",
+        "start": 151,
+        "end": 157
+      }
+    ]
+  }
+]

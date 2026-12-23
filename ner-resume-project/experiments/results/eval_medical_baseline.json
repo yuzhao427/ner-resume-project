@@ -1,0 +1,145 @@
+{
+  "matching_mode": "strict",
+  "num_samples": 5,
+  "total_gold": 75,
+  "total_pred": 78,
+  "total_tp": 75,
+  "micro_precision": 0.9615,
+  "micro_recall": 1.0,
+  "micro_f1": 0.9804,
+  "macro_f1": 0.9804,
+  "per_type": {
+    "NAME": {
+      "tp": 5,
+      "pred": 5,
+      "gold": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "AGE": {
+      "tp": 5,
+      "pred": 5,
+      "gold": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "TIME": {
+      "tp": 5,
+      "pred": 5,
+      "gold": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DEPARTMENT": {
+      "tp": 5,
+      "pred": 5,
+      "gold": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DISEASE": {
+      "tp": 7,
+      "pred": 10,
+      "gold": 7,
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1": 0.8235
+    },
+    "SYMPTOM": {
+      "tp": 16,
+      "pred": 16,
+      "gold": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DRUG": {
+      "tp": 10,
+      "pred": 10,
+      "gold": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "DOSAGE": {
+      "tp": 10,
+      "pred": 10,
+      "gold": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "EXAM": {
+      "tp": 12,
+      "pred": 12,
+      "gold": 12,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "details": [
+    {
+      "id": "M01",
+      "gold_count": 15,
+      "pred_count": 16,
+      "tp": 15,
+      "missed": [],
+      "false_positive": [
+        [
+          62,
+          66,
+          "DISEASE"
+        ]
+      ]
+    },
+    {
+      "id": "M02",
+      "gold_count": 16,
+      "pred_count": 16,
+      "tp": 16,
+      "missed": [],
+      "false_positive": []
+    },
+    {
+      "id": "M03",
+      "gold_count": 14,
+      "pred_count": 15,
+      "tp": 14,
+      "missed": [],
+      "false_positive": [
+        [
+          60,
+          62,
+          "DISEASE"
+        ]
+      ]
+    },
+    {
+      "id": "M04",
+      "gold_count": 15,
+      "pred_count": 16,
+      "tp": 15,
+      "missed": [],
+      "false_positive": [
+        [
+          59,
+          62,
+          "DISEASE"
+        ]
+      ]
+    },
+    {
+      "id": "M05",
+      "gold_count": 15,
+      "pred_count": 15,
+      "tp": 15,
+      "missed": [],
+      "false_positive": []
+    }
+  ]
+}

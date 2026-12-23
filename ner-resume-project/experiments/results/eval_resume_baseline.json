@@ -1,0 +1,194 @@
+{
+  "matching_mode": "strict",
+  "num_samples": 8,
+  "total_gold": 124,
+  "total_pred": 130,
+  "total_tp": 124,
+  "micro_precision": 0.9538,
+  "micro_recall": 1.0,
+  "micro_f1": 0.9764,
+  "macro_f1": 0.9801,
+  "per_type": {
+    "NAME": {
+      "tp": 8,
+      "pred": 8,
+      "gold": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "PHONE": {
+      "tp": 8,
+      "pred": 8,
+      "gold": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "EMAIL": {
+      "tp": 8,
+      "pred": 8,
+      "gold": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "SCHOOL": {
+      "tp": 9,
+      "pred": 9,
+      "gold": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "COMPANY": {
+      "tp": 10,
+      "pred": 10,
+      "gold": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "TITLE": {
+      "tp": 10,
+      "pred": 10,
+      "gold": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "EDU": {
+      "tp": 9,
+      "pred": 9,
+      "gold": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "SKILL": {
+      "tp": 35,
+      "pred": 38,
+      "gold": 35,
+      "precision": 0.9211,
+      "recall": 1.0,
+      "f1": 0.9589
+    },
+    "LOCATION": {
+      "tp": 8,
+      "pred": 11,
+      "gold": 8,
+      "precision": 0.7273,
+      "recall": 1.0,
+      "f1": 0.8421
+    },
+    "TIME": {
+      "tp": 19,
+      "pred": 19,
+      "gold": 19,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "details": [
+    {
+      "id": "R01",
+      "gold_count": 15,
+      "pred_count": 15,
+      "tp": 15,
+      "missed": [],
+      "false_positive": []
+    },
+    {
+      "id": "R02",
+      "gold_count": 15,
+      "pred_count": 16,
+      "tp": 15,
+      "missed": [],
+      "false_positive": [
+        [
+          140,
+          143,
+          "SKILL"
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "gold_count": 17,
+      "pred_count": 17,
+      "tp": 17,
+      "missed": [],
+      "false_positive": []
+    },
+    {
+      "id": "R04",
+      "gold_count": 14,
+      "pred_count": 14,
+      "tp": 14,
+      "missed": [],
+      "false_positive": []
+    },
+    {
+      "id": "R05",
+      "gold_count": 18,
+      "pred_count": 19,
+      "tp": 18,
+      "missed": [],
+      "false_positive": [
+        [
+          121,
+          125,
+          "SKILL"
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "gold_count": 17,
+      "pred_count": 19,
+      "tp": 17,
+      "missed": [],
+      "false_positive": [
+        [
+          76,
+          78,
+          "LOCATION"
+        ],
+        [
+          113,
+          115,
+          "LOCATION"
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "gold_count": 14,
+      "pred_count": 15,
+      "tp": 14,
+      "missed": [],
+      "false_positive": [
+        [
+          133,
+          137,
+          "SKILL"
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "gold_count": 14,
+      "pred_count": 15,
+      "tp": 14,
+      "missed": [],
+      "false_positive": [
+        [
+          77,
+          79,
+          "LOCATION"
+        ]
+      ]
+    }
+  ]
+}

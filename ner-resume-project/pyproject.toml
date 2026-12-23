@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chinese-resume-ner"
+version = "1.0.0"
+description = "任务7：中文命名实体识别应用设计（简历信息提取 + 医疗电子病历实体抽取）"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+model = [
+    "torch==2.16.0",
+    "transformers==4.57.1",
+    "modelscope==1.40.3",
+    "datasets==3.6.0",
+    "addict==2.4.0",
+    "simplejson==4.3.0",
+    "sortedcontainers==2.4.0",
+    "Pillow==13.0.0",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
