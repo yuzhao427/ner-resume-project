@@ -1,0 +1,21 @@
+# ============================================================
+# 完整版依赖清单（可复现 README 中全部四种方案的实验结果）
+# 安装：pip install -r requirements.txt
+# 下载预训练模型：python scripts/download_models.py
+#
+# 若只需运行零依赖的规则方案（baseline / enhanced），
+# 可不安装本文件，直接运行 python main.py --demo。
+# ============================================================
+
+# --- 深度学习与 ModelScope 推理 ---
+torch==2.16.0
+transformers==4.57.1
+modelscope==1.40.3
+datasets==3.6.0
+addict==2.4.0
+simplejson==4.3.0
+sortedcontainers==2.4.0
+Pillow==13.0.0
+
+# --- 可选：自动化测试 ---
+# pytest==9.2.0
