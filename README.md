@@ -50,8 +50,8 @@ hybrid
 - 基础运行零第三方依赖（--method baseline / enhanced 只用标准库），无需 GPU
 - --method pretrained / hybrid 需额外安装深度学习依赖并下载模型权重（约 430 MB，CPU 可推理）
 2.2 安装
-git clone https://github.com/你的用户名/chinese-resume-medical-ner.git
-cd chinese-resume-medical-ner
+git clone https://github.com/yuzhao427/ner-resume-project
+cd ner-resume-project
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate
